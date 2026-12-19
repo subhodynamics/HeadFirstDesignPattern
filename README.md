@@ -23,7 +23,7 @@ Each chapter has its own folder containing revision notes (`README.md`) and Java
 
 | # | Chapter | Pattern(s) | Folder | Status |
 |---|---------|------------|--------|--------|
-| 01 | Welcome to Design Patterns | Strategy | [01-strategy](./01-strategy) | [ ] |
+| 01 | Welcome to Design Patterns | Strategy | [01-strategy](./01-strategy) | [x] |
 | 02 | Keeping your Objects in the Know | Observer | [02-observer](./02-observer) | [ ] |
 | 03 | Decorating Objects | Decorator | [03-decorator](./03-decorator) | [ ] |
 | 04 | Baking with OO Goodness | Factory Method, Abstract Factory | [04-factory](./04-factory) | [ ] |
